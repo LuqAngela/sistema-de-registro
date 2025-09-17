@@ -1,1 +1,1 @@
-console.log("Ejeutando el sistema")
+console.log("Ejecutando el sistema")
